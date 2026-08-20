@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Funk Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="neomorphic-card">
+    <h1 class="title">Funk Visualizer</h1>
+    
+    <div class="visualizer-container">
+      <canvas id="visualizer"></canvas>
+    </div>
+
+    <div class="controls">
+      <label for="audio-upload" class="neo-button file-label">
+        Choose MP3
+      </label>
+      <input type="file" id="audio-upload" accept="audio/mp3, audio/wav">
+      <audio id="audio-player" controls></audio>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
