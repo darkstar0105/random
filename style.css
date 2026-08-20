@@ -1,0 +1,84 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #e0e5ec;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: #4d5b7c;
+}
+
+/* Outer Neomorphic Container */
+.neomorphic-card {
+  background: #e0e5ec;
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 12px 12px 24px #a3b1c6, -12px -12px 24px #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 90%;
+  max-width: 600px;
+}
+
+.title {
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+
+/* Inset Neomorphic Box for Canvas */
+.visualizer-container {
+  width: 100%;
+  height: 250px;
+  border-radius: 15px;
+  background: #e0e5ec;
+  box-shadow: inset 6px 6px 12px #a3b1c6, inset -6px -6px 12px #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+canvas {
+  width: 100%;
+  height: 100%;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+}
+
+/* Extruded Neomorphic Button */
+.neo-button {
+  background: #e0e5ec;
+  padding: 12px 24px;
+  border-radius: 12px;
+  box-shadow: 6px 6px 12px #a3b1c6, -6px -6px 12px #ffffff;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.neo-button:active {
+  box-shadow: inset 4px 4px 8px #a3b1c6, inset -4px -4px 8px #ffffff;
+}
+
+input[type="file"] {
+  display: none;
+}
+
+audio {
+  width: 100%;
+  border-radius: 10px;
+}
